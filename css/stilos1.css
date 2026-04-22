@@ -1,0 +1,351 @@
+ 
+ 
+ 
+ 
+ body {
+     font-family: Arial, sans-serif; 
+     margin: 0;
+     line-height: 1.6;
+     background-color: #fcfaf7; 
+     color: #333;
+     -webkit-font-smoothing: antialiased;
+     -moz-osx-font-smoothing: grayscale;
+ }
+ h1, h2, h3, h4, h5, h6 {
+     font-family: Georgia, serif; 
+     color: #2c3e50; 
+     margin-top: 0;
+     margin-bottom: 0.5em;
+     line-height: 1.2;
+ }
+ h1 { font-size: 3.2em; }
+ h2 { font-size: 2.8em; }
+ h3 { font-size: 2.2em; }
+ p { margin-bottom: 1em; }
+ a {
+     color: #3498db; 
+     text-decoration: none;
+     transition: color 0.3s ease, text-decoration 0.3s ease;
+ }
+ a:hover {
+     color: #3498db; 
+     text-decoration: underline;
+ }
+ img {
+     max-width: 100%;
+     height: auto; 
+     display: block;
+     border-radius: 8px; 
+ }
+ 
+ .text-center { text-align: center; }
+ .lead {
+     font-size: 1.3em;
+     font-weight: 400;
+     margin-bottom: 1.5em;
+     color: #666;
+ }
+ .mt-4 { margin-top: 2rem; }
+ .bg-light { background-color: #fef8f0; }
+ 
+ 
+ 
+ .container {
+     max-width: 1200px;
+     margin: 0 auto;
+     padding: 0 20px;
+ }
+ .section-padding {
+     padding: 80px 0;
+     border-bottom: 1px solid #eee;
+ }
+ .section-padding:last-of-type {
+     border-bottom: none;
+ }
+ .content-section {
+     padding: 60px 0;
+ }
+ 
+ 
+ 
+ .main-header {
+     background-color: #2c3e50; 
+     padding: 18px 0;
+     box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+     position: sticky;
+     top: 0;
+     z-index: 1000;
+ }
+ .header-content {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+ }
+ .logo {
+     color: #fff;
+     font-size: 2.2em;
+     font-weight: bold;
+     text-decoration: none;
+     letter-spacing: 1.5px;
+     text-shadow: 1px 1px 3px rgba(0,0,0,0.4);
+ }
+ 
+  .main-nav ul {
+     list-style: none;
+     margin: 0;
+     padding: 0;
+     display: flex; 
+ }
+ .main-nav ul li {
+     margin-left: 30px; 
+ }
+ .main-nav ul li a {
+     color: #fff;
+     font-weight: 600;
+     padding: 5px 0;
+     position: relative; 
+ }
+ .main-nav ul li a::after { 
+     content: '';
+     position: absolute;
+     width: 0;
+     height: 2px;
+     bottom: -5px;
+     left: 0;
+     background-color: #f1c40f; 
+     transition: width 0.3s ease-out;
+ }
+ .main-nav ul li a:hover::after,
+ .main-nav ul li a.active::after {
+     width: 100%;
+ }
+ 
+ 
+ 
+ .hero-section {
+     background-size: cover;
+     background-position: center;
+     color: #fff;
+     text-align: center;
+     padding: 180px 0;
+     position: relative;
+     z-index: 1;
+ }
+ .hero-section::before {
+     content: '';
+     position: absolute;
+     top: 0;
+     left: 0;
+     right: 0;
+     bottom: 0;
+     background-color: rgba(0, 0, 0, 0.7);
+     z-index: -1;
+ }
+ .hero-content h1 {
+     font-size: 4.8em;
+     margin-bottom: 25px;
+     color: #fff;
+     text-shadow: 3px 3px 8px rgba(0,0,0,0.8);
+ }
+ .hero-content p {
+     font-size: 1.7em;
+     margin-bottom: 40px;
+     text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+ }
+ .btn {
+     display: inline-block;
+     padding: 16px 36px;
+     border-radius: 30px;
+     font-family: Arial, sans-serif; 
+     font-weight: 700;
+     text-transform: uppercase;
+     transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+     letter-spacing: 1px;
+     box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+ }
+ .btn-primary {
+     background-color: #FFD700; 
+     color: #2c3e50;
+ }
+ .btn-primary:hover {
+     background-color: #2c3e50; 
+     transform: translateY(-5px);
+     box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+ }
+ .btn-secondary {
+     background-color: #2c3e50; 
+     color: #fff;
+ }
+ .btn-secondary:hover {
+     background-color: #2c3e50; 
+     transform: translateY(-5px);
+     box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+ }
+ 
+ 
+ 
+ #gastronomia {
+     background-color: #fcfaf7; 
+     padding: 80px 0;
+ }
+ #gastronomia h2 {
+     text-align: center;
+     margin-bottom: 25px;
+     color: #2c3e50; 
+     font-size: 3.5em;
+     text-transform: uppercase;
+     letter-spacing: 2px;
+     position: relative;
+     font-weight: 700;
+     text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+ }
+ #gastronomia h2::after {
+     content: '';
+     display: block;
+     width: 120px;
+     height: 6px;
+     background-color: #FFD700; 
+     margin: 20px auto 0 auto;
+     border-radius: 3px;
+ }
+ #gastronomia > p.lead {
+     max-width: 900px;
+     margin: 0px auto 70px auto;
+     text-align: center;
+     color: #555;
+     font-size: 1.4em;
+     font-style: italic;
+     font-family: Georgia, serif; 
+ }
+ 
+ .gastronomia-item {
+     max-width: 900px; 
+     margin: 0 auto 60px auto; 
+     background-color: #ffffff; 
+     border-radius: 18px; 
+     overflow: hidden;
+     box-shadow: 0 12px 35px rgba(0,0,0,0.1); 
+     transition: transform 0.3s ease, box-shadow 0.3s ease;
+     display: flex;
+     flex-direction: column;
+     border: 1px solid #f0e0d0; 
+ }
+ .gastronomia-item:hover {
+     transform: translateY(-8px); 
+     box-shadow: 0 18px 45px rgba(0,0,0,0.2);
+ }
+ 
+ .dish-header {
+     background-color: #2c3e50; 
+     color: #fff;
+     padding: 18px 25px;
+     display: flex;
+     align-items: center;
+     gap: 15px; 
+     border-bottom: 3px solid #FFD700; 
+ }
+ .dish-header h3 {
+     font-family: Georgia, serif; 
+     font-size: 1.8em;
+     color: #fff;
+     margin: 0; 
+     text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+ }
+ .dish-header .dish-number {
+     font-family: Arial, sans-serif; 
+     font-weight: 700;
+     font-size: 1.6em;
+     color: #FFD700; 
+     background-color: rgba(0,0,0,0.2); 
+     padding: 5px 12px;
+     border-radius: 5px;
+     min-width: 35px; 
+     text-align: center;
+ }
+ 
+ .gastronomia-images {
+     display: grid;
+     
+     grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); 
+     gap: 4px; 
+     background-color: #f5e5c5; 
+     padding: 4px; 
+     
+     
+     
+ }
+ .gastronomia-item .gastronomia-images img {
+     width: 100%;
+     height: auto; 
+     object-fit: contain;  
+     border-radius: 5px; 
+     transition: transform 0.4s ease-in-out, filter 0.3s ease;
+     filter: brightness(0.9);
+ }
+ .gastronomia-item:hover .gastronomia-images img {
+     transform: scale(1.03); 
+     filter: brightness(1);
+ }
+ 
+ 
+ .gastronomia-images img:only-child {
+     grid-column: 1 / -1; 
+     grid-row: 1 / -1; 
+ }
+ 
+ .gastronomia-images:has(img:nth-child(2):last-child) { 
+     grid-template-columns: 1fr 1fr; 
+ }
+ 
+ .gastronomia-images:has(img:nth-child(2):last-child) img:first-child {
+     grid-column: 1 / 2;
+     grid-row: 1 / 2;
+ }
+ 
+ .gastronomia-images:has(img:nth-child(2):last-child) img:nth-child(2) {
+     grid-column: 2 / 3;
+     grid-row: 1 / 2;
+ }
+ 
+ .gastronomia-images:has(img:nth-child(3):last-child) { 
+     grid-template-columns: 2fr;
+ }
+ footer {
+     background-color: #2c3e50; 
+     color: #fefefe;
+     text-align: center;
+     padding: 40px 0;
+     margin-top: 80px;
+     box-shadow: 0 -3px 10px rgba(0,0,0,0.2);
+ }
+ .footer-content {
+     display: flex;
+     flex-wrap: wrap;
+     justify-content: space-between;
+     align-items: center;
+     font-size: 0.95em;
+ }
+ .footer-content p {
+     margin: 0;
+     flex-basis: 100%;
+     margin-bottom: 15px;
+ }
+ .social-links {
+     display: flex;
+     gap: 15px; 
+     margin-left: auto;
+ }
+ .social-links {
+    display: block;
+    line-height: 0;
+ }
+ .social-links {
+    width: 32px;
+    height: 32px;
+    transition: transform 0.2s ease-in-out;
+    border-radius: 4px;
+    object-fit: contain;
+ }
+ .social-links img:hover{
+    transform: scale(1.1);
+ }
